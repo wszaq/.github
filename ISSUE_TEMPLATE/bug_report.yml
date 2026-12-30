@@ -1,0 +1,32 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Leave out passwords, keys, private files and personal data. For a security problem, follow the security policy instead."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you do, what happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: for example macOS 26, Windows 11, Ubuntu 26.04
